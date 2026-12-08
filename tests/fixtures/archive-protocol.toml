@@ -1,0 +1,9 @@
+[checkpoints]
+corpus = "2025-05-20 21:34:23"
+step = 50
+variants = ["no", "sure", "huge"]
+selection = "earliest_common_step"
+block = "layer.1"
+rank_atol = 1e-10
+rank_rtol = 1e-6
+dense_verify_max_dim = 256

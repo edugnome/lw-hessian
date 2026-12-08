@@ -1,0 +1,25 @@
+{
+  "title": "Анализ локальных свойств полносвязных сетей по послойным гессианам",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "The main comparison uses saved second-hidden-layer spectra for three fully connected architectures on 24 datasets. It distinguishes absolute numerical rank, rank per parameter, and rank per neuron. Separate Iris and Diabetes experiments compute the Hessian of the sum of layer outputs with respect to the layer parameters at fixed inputs. The repository includes compact rank tables and Iris and Diabetes probe records for checking the reported results. It does not include the full archive of layer matrices or the external training datasets.",
+  "creators": [
+    {
+      "name": "Bolshim, Maxim",
+      "affiliation": "ITMO University",
+      "orcid": "0009-0009-3037-9852"
+    },
+    {
+      "name": "Kugaevskikh, Alexander",
+      "affiliation": "ITMO University",
+      "orcid": "0000-0002-6676-0518"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "layerwise Hessian",
+    "numerical rank",
+    "multilayer perceptron",
+    "neural network width"
+  ]
+}

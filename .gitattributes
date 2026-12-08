@@ -1,0 +1,7 @@
+# The replay checks these files against the bytes of the saved experiment.
+/data/evidence/width-choice.json text eol=lf
+/data/evidence/width-probes/manifest.csv text eol=lf
+/data/evidence/width-probes/*.npz -text
+/results/width-selection.csv text eol=lf
+/results/width-controls.csv text eol=lf
+/src/lw_hesse/config/width-study.toml text eol=lf

@@ -1,0 +1,52 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+working/
+
+# Local exports and manuscript
+/legacy/
+/paper/
+
+# Keep the two published control tables in their original location.
+/results/*
+!/results/width-selection.csv
+!/results/width-controls.csv
+
+# Local research notes, configuration and helpers
+/configs/
+/tools/
+/PROVENANCE.md
+/CLAUDE.local.md
+.env
+.env.*
+*.pem
+*.key
+*.pkl
+*.pickle
+*.npz
+# The 36 published probes listed in data/evidence/width-probes/manifest.csv.
+!/data/evidence/width-probes/iris-narrow-w1-s10[137]-step50.npz
+!/data/evidence/width-probes/iris-narrow-w1-s10[137]-step1000.npz
+!/data/evidence/width-probes/iris-reference-w2-s10[137]-step50.npz
+!/data/evidence/width-probes/iris-reference-w2-s10[137]-step1000.npz
+!/data/evidence/width-probes/iris-wide-w4-s10[137]-step50.npz
+!/data/evidence/width-probes/iris-wide-w4-s10[137]-step1000.npz
+!/data/evidence/width-probes/diabetes-narrow-w2-s10[137]-step50.npz
+!/data/evidence/width-probes/diabetes-narrow-w2-s10[137]-step1000.npz
+!/data/evidence/width-probes/diabetes-reference-w4-s10[137]-step50.npz
+!/data/evidence/width-probes/diabetes-reference-w4-s10[137]-step1000.npz
+!/data/evidence/width-probes/diabetes-wide-w8-s10[137]-step50.npz
+!/data/evidence/width-probes/diabetes-wide-w8-s10[137]-step1000.npz
+*.tex
+*.bib
+*.pdf
+
+# User-supplied benchmark tables and local training outputs
+/inputs/
+/runs/

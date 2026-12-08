@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lw-hesse"
+version = "1.0.0"
+authors = [
+    {name = "Maxim Bolshim"},
+    {name = "Alexander Kugaevskikh"},
+]
+description = "Layerwise Hessian rank comparisons and controlled measurements in fully connected networks"
+requires-python = ">=3.12"
+readme = "README.md"
+license = "Apache-2.0"
+dependencies = ["numpy>=1.24", "torch>=2.0", "scikit-learn>=1.3", "pandas>=2", "scipy>=1.10"]
+
+[project.optional-dependencies]
+study = ["numpy==2.4.4", "scipy==1.18.1", "scikit-learn==1.8.0", "pandas==3.0.3", "torch==2.11.0"]
+test = ["pytest>=7"]
+lint = [
+    "ruff==0.15.10",
+    "mypy==1.20.0",
+    "pandas-stubs==3.0.3.260530",
+    "scipy-stubs==1.18.1.1",
+    "scikit-learn-stubs==0.0.3",
+]
+
+[project.urls]
+Repository = "https://github.com/edugnome/lw-hessian"
+
+[project.scripts]
+lw-hesse = "lw_hesse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lw_hesse = ["config/*.toml"]
+"lw_hesse.batch" = ["observed_profiles.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,91 @@
+{
+  "choices": {
+    "diabetes": {
+      "best_mean": 0.5625719275704827,
+      "best_width": 4,
+      "cutoff": 0.5425719275704827,
+      "narrow": 2,
+      "neighbour_tested": {
+        "narrow": true,
+        "wide": true
+      },
+      "range": [
+        2,
+        256
+      ],
+      "reference": 4,
+      "score_range": [
+        0.2707181595539296,
+        0.5625719275704827
+      ],
+      "tested_widths": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "tolerance": 0.02,
+      "wide": 8
+    },
+    "iris": {
+      "best_mean": 0.9666666666666667,
+      "best_width": 4,
+      "cutoff": 0.9333333333333333,
+      "narrow": 1,
+      "neighbour_tested": {
+        "narrow": false,
+        "wide": true
+      },
+      "range": [
+        2,
+        256
+      ],
+      "reference": 2,
+      "score_range": [
+        0.8666666666666667,
+        0.9666666666666667
+      ],
+      "tested_widths": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "tolerance": 0.03333333333333333,
+      "wide": 4
+    }
+  },
+  "identity": {
+    "code": {
+      "width_protocol": "7f376d3ca693114780bf64bc9f1d55bab3bccba459bbb98dcd105e4de28a9c3c",
+      "width_runs": "48803ad20ff9d32d1c6daf54c23277c23449af0a1075a2576abbc9c83ad9575c",
+      "width_selection": "38e798322fc1ea17d79cfea5072cbe8e2ada4a93ce6a82007214cea8aacf5e3b",
+      "width_training": "e9dbb36b2d49baddf2330ba71705d6f6a208ff4f6cca5aa6790f834b5d44478e"
+    },
+    "config_sha256": "23abd157304289e632fdf0782d75b691b6a8b2fb07f8d7461e2d481973317d55",
+    "lock_sha256": "976382ddfa9638f3818f27b423f38c83692136ef5da083bf31cab7afe50fbed0",
+    "receipt_sha256": "38f370cbbc26820d5310d06b1b78fa9b512cde86f8ff5ef183e683b616e8ae8f",
+    "runtime": {
+      "arch": "x86_64",
+      "lab-orchestrator": "1.0.0",
+      "numpy": "2.4.4",
+      "python": "3.12.13",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.18.1",
+      "torch": "2.11.0+cpu"
+    }
+  },
+  "scores_sha256": "f72d68a59808c97784829b27c9012ccbbbfefb5791b43d99091b0e2d9e9d8a15"
+}

@@ -1,0 +1,90 @@
+version = 1
+split_seed = 42
+probe_seed = 2718
+split_method = "train_60_then_equal_holdouts; sklearn train_test_split twice with seed 42; sorted row IDs"
+row_id = "zero-based bundled table row"
+scikit_learn = "1.8.0"
+numpy = "2.4.4"
+torch = "2.11.0+cpu"
+python = "3.12"
+search_seeds = [11, 23, 37]
+measure_seeds = [101, 103, 107]
+
+[selection]
+widths = [4, 8, 16, 32, 64, 128, 256]
+extensions = [2, 512]
+max_extensions = 1
+max_midpoints = 2
+midpoint_rule = "geometric nearest tested neighbours of updated peak; round half up"
+reference_rule = "least tested width within tolerance of best mean validation; smaller width wins peak ties"
+neighbours = "max(1, round_half_up(ref/2)), ref, 2*ref"
+
+[training]
+profile = "w,max(1,floor(w/2))"
+activation = "tanh"
+output = "linear"
+init = "xavier_uniform; zero_bias"
+optimizer = "SGD"
+lr = 0.01
+momentum = 0.9
+batch = 16
+batch_schedule = "PCG64(seed); shuffle train row positions per epoch; drop last short batch"
+updates = 1000
+early_stopping = false
+normalization_layer = false
+dropout = false
+dtype = "float32"
+threads = 1
+deterministic_cpu = true
+
+[measurement]
+layer = "second hidden affine+bias"
+activation_control = "frozen relu; kink marked nonsmooth"
+aggregator = "sum over rows and output units"
+dtype = "float64; cast frozen first-layer parameters and preprocessed input before computing z"
+steps = [50, 1000]
+primary_step = 50
+timing = "post-update"
+batches = [1, 2, 4, 8]
+primary_batch = 4
+rank_atol = 1e-10
+rank_rtol = 1e-6
+input_atol = 1e-12
+input_rtol = 1e-10
+
+[archive]
+steps = [50, 100]
+rank_atol = 1e-10
+rank_rtols = [1e-7, 1e-6, 1e-5]
+primary_rtol = 1e-6
+block_tolerance = 1e-6
+max_dense_params = 256
+reference_batch = 4 # comparator, not an identification of the historical batch
+coordinate_order = "row-major W then b; explicit neuron grouping"
+
+[resources]
+max_trainings = 78
+max_added_mib = 512
+min_free_mib = 4096
+
+[tasks.iris]
+source = "sklearn.datasets.load_iris; bundled corrected Fisher/Anderson table"
+metric = "accuracy"
+tolerance = "1/n_val"
+loss = "cross_entropy"
+stratified = true
+data_sha256 = "e21649a7e4eea9221765feb81adce0a0c611690bc5a5c075c28069bf0484e6b6"
+split_sha256 = "35d8ca01eed43f6c469712801f543daddce9d6b0937dd04a7aca0c572ad3ae0b"
+prepared_sha256 = "7e17d008c368d0aeceb15e8b999c37f333aaf11f5cd73dc426d434367de3967f"
+probe_ids = [112, 105, 125, 0, 37, 89, 96, 39]
+
+[tasks.diabetes]
+source = "sklearn.datasets.load_diabetes(scaled=False); bundled Efron et al. raw features"
+metric = "r2_original_scale"
+tolerance = 0.02
+loss = "mse_train_scaled_target"
+stratified = false
+data_sha256 = "df9d01735f5f07c423dac75fed51ba0c9ee5bbdc10644f6468838521ea7c039d"
+split_sha256 = "a6eb8910e6b4fa202833f71fb899ae92e7a93e18fa1e8702779fe4fe8fc3161c"
+prepared_sha256 = "4e3289b1b97f0e6b40d8efb57ec9b2aaffb83b108c29e1d78ddaa012b05a097c"
+probe_ids = [330, 310, 366, 2, 125, 258, 295, 438]

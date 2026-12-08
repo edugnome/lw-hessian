@@ -1,0 +1,157 @@
+dataset,variant,step,status,absence_scope,complete_triple,paired_complete_triple
+Adult Income,no,50,present,index,true,true
+Adult Income,no,100,present,index,true,true
+Adult Income,sure,50,present,index,true,true
+Adult Income,sure,100,present,index,true,true
+Adult Income,huge,50,present,index,true,true
+Adult Income,huge,100,present,index,true,true
+Airfoil Self-Noise,no,50,present,index,true,true
+Airfoil Self-Noise,no,100,present,index,true,true
+Airfoil Self-Noise,sure,50,present,index,true,true
+Airfoil Self-Noise,sure,100,present,index,true,true
+Airfoil Self-Noise,huge,50,present,index,true,true
+Airfoil Self-Noise,huge,100,present,index,true,true
+Breast Cancer Wisconsin,no,50,present,index,false,false
+Breast Cancer Wisconsin,no,100,present,index,false,false
+Breast Cancer Wisconsin,sure,50,present,index,false,false
+Breast Cancer Wisconsin,sure,100,missing,index,false,false
+Breast Cancer Wisconsin,huge,50,missing,index,false,false
+Breast Cancer Wisconsin,huge,100,missing,index,false,false
+Concrete Compressive Strength,no,50,present,index,true,true
+Concrete Compressive Strength,no,100,present,index,true,true
+Concrete Compressive Strength,sure,50,present,index,true,true
+Concrete Compressive Strength,sure,100,present,index,true,true
+Concrete Compressive Strength,huge,50,present,index,true,true
+Concrete Compressive Strength,huge,100,present,index,true,true
+Credit Card Fraud Detection,no,50,present,index,true,true
+Credit Card Fraud Detection,no,100,present,index,true,true
+Credit Card Fraud Detection,sure,50,present,index,true,true
+Credit Card Fraud Detection,sure,100,present,index,true,true
+Credit Card Fraud Detection,huge,50,present,index,true,true
+Credit Card Fraud Detection,huge,100,present,index,true,true
+Diabetes,no,50,present,index,true,true
+Diabetes,no,100,present,index,true,true
+Diabetes,sure,50,present,index,true,true
+Diabetes,sure,100,present,index,true,true
+Diabetes,huge,50,present,index,true,true
+Diabetes,huge,100,present,index,true,true
+Digits,no,50,present,index,true,true
+Digits,no,100,present,index,true,true
+Digits,sure,50,present,index,true,true
+Digits,sure,100,present,index,true,true
+Digits,huge,50,present,index,true,true
+Digits,huge,100,present,index,true,true
+Energy Efficiency,no,50,present,index,true,true
+Energy Efficiency,no,100,present,index,true,true
+Energy Efficiency,sure,50,present,index,true,true
+Energy Efficiency,sure,100,present,index,true,true
+Energy Efficiency,huge,50,present,index,true,true
+Energy Efficiency,huge,100,present,index,true,true
+Iris,no,50,present,index,true,true
+Iris,no,100,present,index,true,true
+Iris,sure,50,present,index,true,true
+Iris,sure,100,present,index,true,true
+Iris,huge,50,present,index,true,true
+Iris,huge,100,present,index,true,true
+Make Biclusters,no,50,present,index,false,false
+Make Biclusters,no,100,present,index,false,false
+Make Biclusters,sure,50,present,index,false,false
+Make Biclusters,sure,100,present,index,false,false
+Make Biclusters,huge,50,missing,index,false,false
+Make Biclusters,huge,100,missing,index,false,false
+Make Blobs,no,50,present,index,true,true
+Make Blobs,no,100,present,index,true,true
+Make Blobs,sure,50,present,index,true,true
+Make Blobs,sure,100,present,index,true,true
+Make Blobs,huge,50,present,index,true,true
+Make Blobs,huge,100,present,index,true,true
+Make Checkerboard,no,50,present,index,true,false
+Make Checkerboard,no,100,present,index,false,false
+Make Checkerboard,sure,50,present,index,true,false
+Make Checkerboard,sure,100,present,index,false,false
+Make Checkerboard,huge,50,present,index,true,false
+Make Checkerboard,huge,100,missing,index,false,false
+Make Circles,no,50,present,index,true,true
+Make Circles,no,100,present,index,true,true
+Make Circles,sure,50,present,index,true,true
+Make Circles,sure,100,present,index,true,true
+Make Circles,huge,50,present,index,true,true
+Make Circles,huge,100,present,index,true,true
+Make Classification,no,50,present,index,true,true
+Make Classification,no,100,present,index,true,true
+Make Classification,sure,50,present,index,true,true
+Make Classification,sure,100,present,index,true,true
+Make Classification,huge,50,present,index,true,true
+Make Classification,huge,100,present,index,true,true
+Make Friedman1,no,50,present,index,true,true
+Make Friedman1,no,100,present,index,true,true
+Make Friedman1,sure,50,present,index,true,true
+Make Friedman1,sure,100,present,index,true,true
+Make Friedman1,huge,50,present,index,true,true
+Make Friedman1,huge,100,present,index,true,true
+Make Friedman3,no,50,present,index,true,true
+Make Friedman3,no,100,present,index,true,true
+Make Friedman3,sure,50,present,index,true,true
+Make Friedman3,sure,100,present,index,true,true
+Make Friedman3,huge,50,present,index,true,true
+Make Friedman3,huge,100,present,index,true,true
+Make Gaussian Quantiles,no,50,present,index,true,true
+Make Gaussian Quantiles,no,100,present,index,true,true
+Make Gaussian Quantiles,sure,50,present,index,true,true
+Make Gaussian Quantiles,sure,100,present,index,true,true
+Make Gaussian Quantiles,huge,50,present,index,true,true
+Make Gaussian Quantiles,huge,100,present,index,true,true
+Make Hastie 10 2,no,50,present,index,true,true
+Make Hastie 10 2,no,100,present,index,true,true
+Make Hastie 10 2,sure,50,present,index,true,true
+Make Hastie 10 2,sure,100,present,index,true,true
+Make Hastie 10 2,huge,50,present,index,true,true
+Make Hastie 10 2,huge,100,present,index,true,true
+Make Moons,no,50,present,index,true,true
+Make Moons,no,100,present,index,true,true
+Make Moons,sure,50,present,index,true,true
+Make Moons,sure,100,present,index,true,true
+Make Moons,huge,50,present,index,true,true
+Make Moons,huge,100,present,index,true,true
+Make Multilabel Classification,no,50,present,index,true,true
+Make Multilabel Classification,no,100,present,index,true,true
+Make Multilabel Classification,sure,50,present,index,true,true
+Make Multilabel Classification,sure,100,present,index,true,true
+Make Multilabel Classification,huge,50,present,index,true,true
+Make Multilabel Classification,huge,100,present,index,true,true
+Make Regression,no,50,present,index,true,true
+Make Regression,no,100,present,index,true,true
+Make Regression,sure,50,present,index,true,true
+Make Regression,sure,100,present,index,true,true
+Make Regression,huge,50,present,index,true,true
+Make Regression,huge,100,present,index,true,true
+Make S Curve,no,50,present,index,true,true
+Make S Curve,no,100,present,index,true,true
+Make S Curve,sure,50,present,index,true,true
+Make S Curve,sure,100,present,index,true,true
+Make S Curve,huge,50,present,index,true,true
+Make S Curve,huge,100,present,index,true,true
+Make Swiss Roll,no,50,present,index,true,true
+Make Swiss Roll,no,100,present,index,true,true
+Make Swiss Roll,sure,50,present,index,true,true
+Make Swiss Roll,sure,100,present,index,true,true
+Make Swiss Roll,huge,50,present,index,true,true
+Make Swiss Roll,huge,100,present,index,true,true
+SpamBase,no,50,present,index,true,true
+SpamBase,no,100,present,index,true,true
+SpamBase,sure,50,present,index,true,true
+SpamBase,sure,100,present,index,true,true
+SpamBase,huge,50,present,index,true,true
+SpamBase,huge,100,present,index,true,true
+Titanic Dataset,no,50,present,index,true,true
+Titanic Dataset,no,100,present,index,true,true
+Titanic Dataset,sure,50,present,index,true,true
+Titanic Dataset,sure,100,present,index,true,true
+Titanic Dataset,huge,50,present,index,true,true
+Titanic Dataset,huge,100,present,index,true,true
+Wine,no,50,present,index,true,false
+Wine,no,100,present,index,false,false
+Wine,sure,50,present,index,true,false
+Wine,sure,100,present,index,false,false
+Wine,huge,50,present,index,true,false
+Wine,huge,100,missing,index,false,false

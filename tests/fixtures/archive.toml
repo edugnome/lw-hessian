@@ -1,0 +1,9 @@
+[archive]
+steps = [50, 100]
+rank_atol = 1e-10
+rank_rtols = [1e-7, 1e-6, 1e-5]
+primary_rtol = 1e-6
+block_tolerance = 1e-6
+max_dense_params = 256
+reference_batch = 4
+coordinate_order = "row-major W then b; explicit neuron grouping"
