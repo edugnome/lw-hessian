@@ -4,7 +4,10 @@ message: "При использовании программы укажите в
 type: software
 license: Apache-2.0
 version: "1.0.0"
-url: "https://github.com/edugnome/lw-hessian"
+doi: "10.5281/zenodo.24979229"
+date-released: "2026-12-08"
+repository-code: "https://github.com/edugnome/lw-hessian"
+url: "https://doi.org/10.5281/zenodo.24979229"
 abstract: >-
   The main comparison uses saved second-hidden-layer spectra for three fully connected architectures on 24 datasets.
   It distinguishes absolute numerical rank, rank per parameter, and rank per neuron.

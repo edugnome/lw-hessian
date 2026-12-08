@@ -2,6 +2,8 @@
 
 Код и данные к статье.
 
+[![DOI](https://zenodo.org/badge/github/1478019403.svg)](https://doi.org/10.5281/zenodo.24979228)
+
 **Maxim Bolshim, Alexander Kugaevskikh**
 
 **Журнал:** [Научно-технический вестник информационных технологий, механики и оптики](https://ntv.ifmo.ru/).
@@ -104,18 +106,20 @@ make typecheck PYTHON=python
 
 ## Цитирование
 
-В ссылке на код укажите версию, на которой выполнены расчёты:
+Для цитирования кода и данных этой работы используйте [архив версии 1.0.0 на Zenodo](https://doi.org/10.5281/zenodo.24979229):
 
 ```bibtex
 @software{bolshim_lwhesse,
-  title   = {Анализ локальных свойств полносвязных сетей по послойным гессианам},
-  author  = {Bolshim, Maxim and Kugaevskikh, Alexander},
-  version = {1.0.0},
-  url     = {https://github.com/edugnome/lw-hessian}
+  title     = {Анализ локальных свойств полносвязных сетей по послойным гессианам},
+  author    = {Bolshim, Maxim and Kugaevskikh, Alexander},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24979229}
 }
 ```
 
-Данные для цитирования кода есть в [CITATION.cff](CITATION.cff). Для выпуска с DOI замените URL репозитория на DOI той версии, которую вы использовали. Если ссылаетесь на результаты исследования, укажите статью.
+Данные для цитирования кода есть в [CITATION.cff](CITATION.cff). Если ссылаетесь на результаты исследования, укажите статью.
 
 ## Лицензия
 
